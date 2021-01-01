@@ -1,4 +1,4 @@
-# Migrate From Version 5 to Version 6
+# Migrate From Version 2 to Version 3
 
 Version 6 was designed to support Yarn PNP using `loose` mode as well as node 14. 
 
