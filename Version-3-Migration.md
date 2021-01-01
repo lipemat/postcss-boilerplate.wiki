@@ -13,3 +13,4 @@ The `css_folder` value no longer defaults to `""` and instead defaults to `"css/
   "css_folder": ""
 }
 ```
+If you previously had this value set to `"css/"` you may optionally remove it.
