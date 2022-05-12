@@ -2,9 +2,10 @@
 Live reload will be loaded via https when `certificates` are provided via `package.json`.
 URL for livereload must be updated to use `https` and the certificate's origin domain for projects with the `certificates` provided.
 
+[More information here](https://github.com/lipemat/postcss-boilerplate#certificates).
+
 If you are using [wordpress-libs](https://github.com/lipemat/wordpress-libs), the `live_reload` method now supports passing a domain for SSL.
 
-[more information here](https://github.com/lipemat/postcss-boilerplate#certificates)
 
 ## .revision Generation
 The package no longer supports `regenerate_revision`. If you were using it, you must find an alternative.
