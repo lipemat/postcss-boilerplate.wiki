@@ -6,3 +6,7 @@ The following keys have new defaults and should be specified in the project's pa
 3. `shortCssClasses` changed to `true` instead of `false`.
 4. `brotliFiles` changed to `true` instead of `false`.
 5. `cssEnums` changed to `true` instead of `false`.
+
+## Removed Default Export From `package-config` Helper
+
+The package configuration may now only be retrieved by calling the `getPackgeConfig` function exported by `helpers/package-config.ts`.
