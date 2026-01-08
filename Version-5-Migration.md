@@ -10,3 +10,7 @@ The following keys have new defaults and should be specified in the project's pa
 ## Removed Default Export From `package-config` Helper
 
 The package configuration may now only be retrieved by calling the `getPackageConfig` function exported by `helpers/package-config.ts`.
+
+## Remove `combinedJson: false` Option
+
+The `combinedJson` configuration option has been removed in favor of always `true`. If your package is using `combinedJson: false` you must update your handling of the CSS module .json file to use version 5.
