@@ -1,0 +1,8 @@
+## New Defaults For package.json Configuration
+
+The following keys have new defaults and should be specified in the project's package.json before updating:
+1. `css_folder` changed to `./css/dist/` instead of `css/`.
+2. `combinedJson` changed to `true` instead of `false`.
+3. `shortCssClasses` changed to `true` instead of `false`.
+4. `brotliFiles` changed to `true` instead of `false`.
+5. `cssEnums` changed to `true` instead of `false`.
