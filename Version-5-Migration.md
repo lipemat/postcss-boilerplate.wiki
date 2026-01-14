@@ -2,6 +2,7 @@
 
 The following keys have new defaults and should be specified in the project's package.json before updating:
 1. `css_folder` changed to `./css/dist/` instead of `css/`.
+2. `file_name` has been changed to `mainCssFileName`.
 2. `combinedJson` removed entirely. Using `false` no longer has any effect.
 3. `shortCssClasses` changed to `true` instead of `false`.
 4. `brotliFiles` changed to `true` instead of `false`.
